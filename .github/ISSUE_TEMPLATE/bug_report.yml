@@ -1,0 +1,57 @@
+name: Report a problem
+description: A plugin failed, returned wrong data or did not install.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. **Remove API tokens and personal data** before you submit.
+        For a security problem, email info@fuelmyagent.com instead of opening an issue.
+  - type: dropdown
+    id: app
+    attributes:
+      label: Agent app
+      options:
+        - Claude Code
+        - Claude (chat or Cowork)
+        - OpenAI Codex
+        - Gemini CLI
+        - GitHub Copilot (CLI or VS Code)
+        - Cursor
+        - Grok
+        - Hermes Agent
+        - OpenCode
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Plugin version
+      description: From the plugin's CHANGELOG.md or your app's plugin list.
+      placeholder: "1.0.0"
+  - type: textarea
+    id: asked
+    attributes:
+      label: What you asked
+      description: The prompt or command you gave your agent.
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: The error, the wrong rows, or what the agent said. Name the Actor if the agent showed it.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I removed API tokens, personal data and anything else private from this report.
+          required: true

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Help and frequently asked questions
+    url: https://fuelmyagent.com/support
+    about: Install help, costs and common questions about FuelMyAgent plugins.
+  - name: Apify account or billing
+    url: https://help.apify.com
+    about: Runs are billed on your own Apify account, so Apify answers questions about invoices and credit.

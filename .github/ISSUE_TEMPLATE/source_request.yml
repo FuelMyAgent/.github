@@ -1,0 +1,28 @@
+name: Request a source or feature
+description: Ask for a site, a country or a capability a plugin does not cover yet.
+labels: ["enhancement"]
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Site or dataset
+      placeholder: "e.g. Funda.nl, Ontario contractor licenses, SNCF Connect"
+    validations:
+      required: true
+  - type: input
+    id: region
+    attributes:
+      label: Country or region
+  - type: textarea
+    id: ask
+    attributes:
+      label: What you would ask your agent
+      description: One or two example prompts help us build the right thing.
+      placeholder: "Two-bed apartments to rent in Amsterdam under EUR 2,000."
+    validations:
+      required: true
+  - type: textarea
+    id: fields
+    attributes:
+      label: Fields you need
+      description: For example price, phone number, rating, date.
