@@ -25,20 +25,25 @@
 
 ## Plugins
 
+**Sales, marketing and e-commerce**
+
 | Plugin | Ask your agent to | Actors |
 | :-- | :-- | :-: |
-| [**Real Estate Research**](https://github.com/FuelMyAgent/real-estate-research) | Find homes for sale and to rent in 11 countries, check sold prices and comps, pull property records, find agents, get US neighborhood reports | 26 |
+| [**Local Business Leads**](https://github.com/FuelMyAgent/local-business-leads) | Build lead lists for any business type in any city, with phones, websites, ratings and, for five niches, business emails, from Google Maps and 12 more sources | 14 |
+| [**Social Media & Ad Research**](https://github.com/FuelMyAgent/social-media-ad-research) | See what a brand advertises on Meta, TikTok, LinkedIn and Google, what trends on YouTube and Reels, and what Reddit says, with a link to every ad | 13 |
+| [**E-commerce Product Research**](https://github.com/FuelMyAgent/ecommerce-product-research) | Find where a product is cheapest across Amazon, Walmart, Target, eBay and Google Shopping, audit a Shopify store, find Alibaba suppliers | 17 |
+| [**AI Visibility & GEO Audit**](https://github.com/FuelMyAgent/ai-visibility-geo-audit) | See whether ChatGPT, Gemini, Perplexity and Claude mention your brand, which sources they cite instead, and what to fix on your pages | 7 |
+| [**Package Tracker**](https://github.com/FuelMyAgent/trackbuddy-parcel-tracker) | Track parcels from DHL, FedEx, UPS, Amazon Shipping, Maersk and 1,000+ carriers via 17TRACK, and flag the late ones in a whole list | 13 |
+
+**Research and due diligence**
+
+| Plugin | Ask your agent to | Actors |
+| :-- | :-- | :-: |
 | [**Business Verification**](https://github.com/FuelMyAgent/business-verification) | Check contractor and professional licenses, company registry records and filings, UK sanctions, and build vendor due-diligence reports from public records | 37 |
+| [**Real Estate Research**](https://github.com/FuelMyAgent/real-estate-research) | Find homes for sale and to rent in 11 countries, check sold prices and comps, pull property records, find agents, get US neighborhood reports | 26 |
 | [**Job Market Research**](https://github.com/FuelMyAgent/job-market-research) | Search jobs on 13 boards, see what a company is hiring for on Greenhouse and Ashby, benchmark pay, send job digests | 17 |
 | [**Travel Fare Finder**](https://github.com/FuelMyAgent/travel-fare-finder) | Compare train, bus and flight fares, find the cheapest day, plan trips with stays, restaurants, events and EV charging. Never books | 20 |
 | [**Vehicle & Equipment Market**](https://github.com/FuelMyAgent/vehicle-equipment-market) | Search used cars in the US, Europe, New Zealand and the Gulf, check a fair price, follow Cars & Bids, Bring a Trailer and Copart auctions, price heavy equipment. Never bids or buys | 18 |
-
-**Also on [fuelmyagent.com](https://fuelmyagent.com/plugins):**
-[Package Tracker](https://fuelmyagent.com/plugins/trackbuddy-parcel-tracker) ·
-[Local Business Leads](https://fuelmyagent.com/plugins/local-business-leads) ·
-[Social Media & Ad Research](https://fuelmyagent.com/plugins/social-media-ad-research) ·
-[E-commerce Product Research](https://fuelmyagent.com/plugins/ecommerce-product-research) ·
-[AI Visibility & GEO Audit](https://fuelmyagent.com/plugins/ai-visibility-geo-audit)
 
 ## Works in your agent
 
