@@ -5,18 +5,19 @@
 </p>
 
 <p align="center">
-  <a href="https://fuelmyagent.com"><img alt="Website: fuelmyagent.com" src="https://img.shields.io/badge/Website-fuelmyagent.com-F26A21?style=flat-square&labelColor=1A1815"></a>
-  <a href="https://www.youtube.com/@FuelMyAgent"><img alt="YouTube: @FuelMyAgent" src="https://img.shields.io/badge/YouTube-%40FuelMyAgent-F26A21?style=flat-square&logo=youtube&logoColor=white&labelColor=1A1815"></a>
-  <a href="https://apify.com/muhammadafzal"><img alt="Actors on Apify Store" src="https://img.shields.io/badge/Apify%20Store-Actors-F26A21?style=flat-square&labelColor=1A1815"></a>
-  <a href="mailto:info@fuelmyagent.com"><img alt="Email: info@fuelmyagent.com" src="https://img.shields.io/badge/Email-info%40fuelmyagent.com-F26A21?style=flat-square&labelColor=1A1815"></a>
-  <img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-F26A21?style=flat-square&labelColor=1A1815">
+  <a href="https://fuelmyagent.com"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="https://fuelmyagent.com/plugins"><b>Plugins</b></a> &nbsp;·&nbsp;
+  <a href="https://fuelmyagent.com/scrapers"><b>Scrapers</b></a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@FuelMyAgent"><b>YouTube</b></a> &nbsp;·&nbsp;
+  <a href="https://apify.com/muhammadafzal"><b>Apify Store</b></a> &nbsp;·&nbsp;
+  <a href="mailto:info@fuelmyagent.com"><b>Email</b></a>
 </p>
 
 <h3 align="center">Ask in plain words. Your agent fetches the data and hands back one clean table.</h3>
 
 <p align="center">
-  FuelMyAgent builds free, open-source plugins that give AI agents real web data: property listings, license checks,<br>
-  job postings, travel fares, used-car prices, leads, competitor ads and more. Each plugin knows which sources to use,<br>
+  FuelMyAgent builds free, open-source plugins that give AI agents real web data: property listings, license checks,
+  job postings, travel fares, used-car prices, leads, competitor ads and more. Each plugin knows which sources to use,
   runs them as Apify Actors on your own Apify account, and you pay only for the results that come back.
 </p>
 
