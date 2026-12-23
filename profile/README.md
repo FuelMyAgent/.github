@@ -44,6 +44,7 @@
 | [**Job Market Research**](https://github.com/FuelMyAgent/job-market-research) | Search jobs on 13 boards, see what a company is hiring for on Greenhouse and Ashby, benchmark pay, send job digests | 17 |
 | [**Travel Fare Finder**](https://github.com/FuelMyAgent/travel-fare-finder) | Compare train, bus and flight fares, find the cheapest day, plan trips with stays, restaurants, events and EV charging. Never books | 20 |
 | [**Vehicle & Equipment Market**](https://github.com/FuelMyAgent/vehicle-equipment-market) | Search used cars in the US, Europe, New Zealand and the Gulf, check a fair price, follow Cars & Bids, Bring a Trailer and Copart auctions, price heavy equipment. Never bids or buys | 18 |
+| [**Resale & Classifieds**](https://github.com/FuelMyAgent/resale-classifieds) | Search second-hand listings in eight countries, compare used phone prices, check resale and collectibles prices. Never buys, bids or contacts sellers | 14 |
 
 ## Works in your agent
 
@@ -62,12 +63,13 @@ The skills also load in other agents that support them. Each plugin's README has
 
 ## Get started
 
-**1. Install a plugin.** In Claude Code, add its marketplace and install it:
+**1. Install a plugin.** Every plugin is in one marketplace, [`FuelMyAgent/fuelmyagent`](https://github.com/FuelMyAgent/fuelmyagent). In Claude Code, one command adds it and installs the plugin:
 
 ```bash
-claude plugin marketplace add FuelMyAgent/real-estate-research
-claude plugin install real-estate-research@fuelmyagent-real-estate
+claude plugin install real-estate-research --marketplace FuelMyAgent/fuelmyagent
 ```
+
+In the Claude app, [open it in Claude](https://claude.ai/customize/plugins/new?marketplace=FuelMyAgent%2Ffuelmyagent&plugin=real-estate-research), press **Sync**, then **Add** on the plugin. By hand: open **Customize > Plugins**, choose **Add > Add marketplace > Add from a repository** and enter `FuelMyAgent/fuelmyagent`. For Codex, Copilot and other agents, see [the marketplace's README](https://github.com/FuelMyAgent/fuelmyagent#install).
 
 **2. Connect Apify.** Connect the plugin's server (`/mcp` in Claude Code) and sign in to Apify in the browser window that opens. Free Apify accounts include monthly usage credit, so you can try a plugin without adding a card.
 
