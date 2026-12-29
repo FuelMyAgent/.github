@@ -25,6 +25,14 @@
 
 ## Plugins
 
+**All in one**
+
+| Plugin | Ask your agent to | Actors |
+| :-- | :-- | :-: |
+| [**FuelMyAgent**](https://github.com/FuelMyAgent/fuelmyagent) | Do every job below, and get live data from many more websites, with one install and one Apify sign-in | 359 |
+
+Or install a single plugin for just one job. Please don't install both: your AI would see the same skills twice.
+
 **Sales, marketing and e-commerce**
 
 | Plugin | Ask your agent to | Actors |
@@ -63,13 +71,19 @@ The skills also load in other agents that support them. Each plugin's README has
 
 ## Get started
 
-**1. Install a plugin.** Every plugin is in one marketplace, [`FuelMyAgent/fuelmyagent`](https://github.com/FuelMyAgent/fuelmyagent). In Claude Code, one command adds it and installs the plugin:
+**1. Install a plugin.** Every plugin is in one marketplace, [`FuelMyAgent/fuelmyagent`](https://github.com/FuelMyAgent/fuelmyagent). In Claude Code, one command adds it and installs the all-in-one plugin:
+
+```bash
+claude plugin install fuelmyagent --marketplace FuelMyAgent/fuelmyagent
+```
+
+For a single plugin, use its name instead:
 
 ```bash
 claude plugin install real-estate-research --marketplace FuelMyAgent/fuelmyagent
 ```
 
-In the Claude app, [open it in Claude](https://claude.ai/customize/plugins/new?marketplace=FuelMyAgent%2Ffuelmyagent&plugin=real-estate-research), press **Sync**, then **Add** on the plugin. By hand: open **Customize > Plugins**, choose **Add > Add marketplace > Add from a repository** and enter `FuelMyAgent/fuelmyagent`. For Codex, Copilot and other agents, see [the marketplace's README](https://github.com/FuelMyAgent/fuelmyagent#install).
+In the Claude app, [open the marketplace in Claude](https://claude.ai/customize/plugins/new?marketplace=FuelMyAgent%2Ffuelmyagent&plugin=fuelmyagent), press **Sync**, then **Add** on the plugin you want. By hand: open **Customize > Plugins**, choose **Add > Add marketplace > Add from a repository** and enter `FuelMyAgent/fuelmyagent`. For Codex, Copilot and other agents, see [the marketplace's README](https://github.com/FuelMyAgent/fuelmyagent#install).
 
 **2. Connect Apify.** Connect the plugin's server (`/mcp` in Claude Code) and sign in to Apify in the browser window that opens. Free Apify accounts include monthly usage credit, so you can try a plugin without adding a card.
 
@@ -81,7 +95,7 @@ In the Claude app, [open it in Claude](https://claude.ai/customize/plugins/new?m
   <tr>
     <td width="50%" valign="top">
       <b>Free and open source</b><br>
-      Every plugin is MIT-licensed, and its <code>.mcp.json</code> lists exactly which Apify Actors it can call.
+      Every plugin is MIT-licensed. A single plugin's <code>.mcp.json</code> lists exactly which Apify Actors it can call. The all-in-one plugin's connection has no such list, but its skills run only our own Actors.
     </td>
     <td width="50%" valign="top">
       <b>Pay per result</b><br>
