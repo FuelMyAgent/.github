@@ -17,8 +17,9 @@
 
 <p align="center">
   FuelMyAgent builds free, open-source plugins that give AI agents real web data: property listings, license checks,
-  job postings, travel fares, used-car prices, leads, competitor ads and more. Each plugin knows which sources to use,
-  runs them as Apify Actors on your own Apify account, and you pay only for the results that come back.
+  job postings, travel fares, used-car prices, leads, competitor ads and more. Each plugin knows which sources to use
+  and runs them as Apify Actors on your own Apify account. Apify bills each result and, for most sources, a start fee
+  per run.
 </p>
 
 <br>
@@ -99,7 +100,7 @@ In the Claude app, [open the marketplace in Claude](https://claude.ai/customize/
     </td>
     <td width="50%" valign="top">
       <b>Pay per result</b><br>
-      Apify bills each result on your own account at the Actor's published price. No subscription to us.
+      Apify bills each result and, for most sources, a start fee per run, on your own account at the Actor's published prices. No subscription to us.
     </td>
   </tr>
   <tr>
