@@ -96,7 +96,7 @@ In the Claude app, [open the marketplace in Claude](https://claude.ai/customize/
   <tr>
     <td width="50%" valign="top">
       <b>Free and open source</b><br>
-      Every plugin is MIT-licensed. A single plugin's <code>.mcp.json</code> lists exactly which Apify Actors it can call. The all-in-one plugin's connection has no such list, but its skills run only our own Actors.
+      Every plugin is MIT-licensed. A single plugin's <code>.mcp.json</code> lists exactly which Apify Actors it can call. The all-in-one plugin's connection has no such list: it can start any Actor on Apify, and its skills tell your AI to run only our own Actors.
     </td>
     <td width="50%" valign="top">
       <b>Pay per result</b><br>
